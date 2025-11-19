@@ -1,0 +1,81 @@
+# Reel Configuration Template
+# Copy this file and customize for your reel
+
+title: "Your Reel Title Here"
+description: "Brief description of what this reel is about"
+
+# Audio Configuration
+audio:
+  tts_enabled: false             # Enable text-to-speech (set to true for voiceovers)
+  voice: default                 # Voice to use (system dependent)
+  speed: 1.0                     # Speech speed (0.5 to 2.0)
+  background_music: null         # Filename from assets/audio/ or null
+  background_volume: 0.3         # Background music volume (0.0 to 1.0)
+
+# Global Visual Style
+# These settings apply to all scenes unless overridden
+style:
+  width: 1080                    # Video width (keep at 1080)
+  height: 1920                   # Video height (keep at 1920 for 9:16)
+  fps: 30                        # Frames per second
+  background_color: "#ffffff"    # Default background color (hex)
+  text_color: "#000000"          # Default text color (hex)
+  font_size: 70                  # Default font size
+  font_family: "Inter-Bold"      # Font name (Inter-Bold, Inter-Regular, Inter-Light, etc.)
+  text_position: "center"        # Default text position
+  transition_duration: 0.5       # Transition duration in seconds
+  show_ui: true                  # Show header/footer UI overlay with branding
+
+# Scenes
+# Each scene is a segment of your video
+scenes:
+  # Scene 1
+  - text: "Opening statement or hook"
+    duration: 4.0                # Scene duration in seconds
+    background: "#ffffff"        # Override background color
+    font_size: 75                # Override font size (optional)
+    
+  # Scene 2
+  - text: "Main message or key point"
+    duration: 5.0
+    background: "#f5f5f5"        # Subtle gray for alternating scenes
+    font_size: 65
+    
+  # Scene 3
+  - text: "Supporting detail or explanation"
+    duration: 4.5
+    background: "#ffffff"
+    
+  # Scene 4  
+  - text: "Call to action or closing thought"
+    duration: 4.0
+    background: "#f5f5f5"
+    font_size: 70
+    
+  # Final scene - branding
+  - text: "mutua.nyc"
+    duration: 2.5
+    background: "#ffffff"
+    font_size: 90
+    text_color: "#4ade80"        # Brand color (green accent)
+
+# Tips:
+# - Keep scenes between 3-6 seconds for good pacing
+# - Total length of 30-60 seconds works well for Instagram
+# - Use shorter text (under 15 words per scene)
+# - Vary background colors slightly for visual interest
+# - End with your brand/call-to-action
+# - Test on mobile - that's where people will watch!
+
+# Scene Options Reference:
+# - text: The text to display and speak
+# - duration: How long the scene lasts (seconds)
+# - background: Hex color like "#1a0f0a"
+# - background_type: "color" or "image"
+# - font_size: Text size (override global)
+# - text_color: Text color (override global)
+# - font_family: Font name (override global)
+# - text_position: "center", "top", "bottom"
+# - transition: "fade" or null
+# - transition_duration: Transition length (seconds)
+

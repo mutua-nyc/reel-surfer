@@ -1,0 +1,64 @@
+title: "Data Sovereignty in Mutual Aid"
+description: "A short explainer on data sovereignty for mutual aid networks"
+
+audio:
+  tts_enabled: false
+  voice: default
+  speed: 1.05
+  background_music: null
+  background_volume: 0.3
+
+style:
+  width: 1080
+  height: 1920
+  fps: 30
+  background_color: "#ffffff"
+  text_color: "#000000"
+  font_size: 68
+  font_family: "Inter-Bold"
+  text_position: "center"
+  show_ui: true
+
+scenes:
+  - text: "Mutual aid groups hold sensitive information."
+    duration: 4.0
+    background: "#ffffff"
+    
+  - text: "Who needs help. Where they are. What resources exist."
+    duration: 5.0
+    background: "#f5f5f5"
+    font_size: 62
+    
+  - text: "This data doesn't belong on corporate platforms."
+    duration: 4.5
+    background: "#ffffff"
+    
+  - text: "Communities need sovereignty over their own information."
+    duration: 5.0
+    background: "#f5f5f5"
+    
+  - text: "Control over who sees it. How it's shared. When it's deleted."
+    duration: 5.5
+    background: "#ffffff"
+    font_size: 60
+    
+  - text: "Data sovereignty is about power."
+    duration: 4.0
+    background: "#f5f5f5"
+    font_size: 75
+    
+  - text: "The power to protect your community."
+    duration: 4.0
+    background: "#ffffff"
+    
+  - text: "mutua builds infrastructure that keeps that power where it belongs."
+    duration: 6.0
+    background: "#f5f5f5"
+    font_size: 58
+    
+  - text: "mutua.nyc"
+    duration: 2.5
+    background: "#ffffff"
+    font_size: 90
+    text_color: "#4ade80"
+
